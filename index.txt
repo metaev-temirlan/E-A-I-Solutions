@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ИП «E.A.I Solutions»</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>ИП «E.A.I Solutions»</h1>
+            <p>Директор: Метаев Т.Ж.</p>
+            <p>Email: <a href="mailto:metaev-temirlan@mail.ru">metaev-temirlan@mail.ru</a></p>
+            <p>Телефон: +7 778 693 40 13</p>
+            <p>Адрес: г. Астана, ул. Сарайшык 5</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#about">О компании</a>
+            <a href="#services">Услуги</a>
+            <a href="#projects">Проекты</a>
+            <a href="#contacts">Контакты</a>
+        </div>
+    </nav>
+
+    <section id="about">
+        <div class="container">
+            <h2>О компании</h2>
+            <p>ИП «E.A.I Solutions» занимается проектированием, установкой и обслуживанием фонтанов, систем автоматизации и ремонтом оборудования. Мы гарантируем качество и надежность каждого проекта.</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2>Услуги</h2>
+            <ul>
+                <li>Проектирование и строительство фонтанов</li>
+                <li>Автоматизация фонтанных и водных систем</li>
+                <li>Ремонт и восстановление оборудования</li>
+                <li>Сметы и консультации по проектам</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Проекты</h2>
+            <div class="projects-grid">
+                <div class="project">Проект 1 (Фото)</div>
+                <div class="project">Проект 2 (Фото)</div>
+                <div class="project">Проект 3 (Фото)</div>
+                <div class="project">Проект 4 (Фото)</div>
+                <div class="project">Проект 5 (Фото)</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts">
+        <div class="container">
+            <h2>Контакты</h2>
+            <p>Адрес: г. Астана, ул. Сарайшык 5</p>
+            <p>Телефон: +7 778 693 40 13</p>
+            <p>Email: <a href="mailto:metaev-temirlan@mail.ru">metaev-temirlan@mail.ru</a></p>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d239.9!2d71.414!3d51.169!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTHCsDEwJzM0LjAiTiA3McKwMjQnMjEuMCJF!5e0!3m2!1sru!2skz!4v1700000000000" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 ИП «E.A.I Solutions». Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
